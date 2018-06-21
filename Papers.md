@@ -22,7 +22,7 @@
 * Two types of data:
   * Observations: encapsulated in a document
   * Objects
-### databaess
+### databases
 * needs to deal with heterogeneous data
 * relational db often slower
   * Hadoop
