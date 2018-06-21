@@ -50,6 +50,7 @@
 * [ref] data integration [8]
 * extensive on challenges
 * good analysis of DB technology
+TODO: continue
 
 ## Resource models
 ### Boek Aksit
