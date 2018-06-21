@@ -1,9 +1,37 @@
 # Terminology
-* *metadata* auxiliary data sensors sends about itself, along with application data
+* **metadata** auxiliary data sensors sends about itself, along with application data
 ## Architecture
 ### sensor-cloud
 * Cloud virtualizes physical sensors
+* Flexible, rliable, schalable
 * [ref] p2 Sensor modeling language [24]
+### Wearable health -> cloud
+* Cloud processing: storage, analytics and visualzation
+* Cloud: scalable & accessible
+### Cloud things: integrating iot and cloud
+* sensorcloud: possible storage solution
+* Storage limtations
+### iot big data difficulties
+* massive amounts of real-time, heterogeneous information
+* problem with geographicly distributed storage and computation (map-reduce)
+### storage object vs document
+* data production, information management and application development decoupled
+* balance cost and performance for data maintenance and analysis
+* |is monitoring-oriented!|
+* potential PaaS: Cloud4Sensing
+* Two types of data:
+  * Observations: encapsulated in a document
+  * Objects
+### databaess
+* needs to deal with heterogeneous data
+* relational db often slower
+  * Hadoop
+  * NoSQL
+    * key-value
+    * document-store
+    * column-store
+    * graph store
+
 
 ## Resource models
 ### Boek Aksit
