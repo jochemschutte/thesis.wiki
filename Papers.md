@@ -1,5 +1,6 @@
 # Terminology
 * **metadata** auxiliary data sensors sends about itself, along with application data
+* **data mining** extracting information out of large amounts of low-level data
 ## Architecture
 ### sensor-cloud
 * Cloud virtualizes physical sensors
@@ -31,7 +32,24 @@
     * document-store
     * column-store
     * graph store
-
+### storage layered architecture
+* IoT data characteristics
+  * Multisource, high heterogeneity (not that hetero)
+  * Huge volume, dynamic flow
+  * Low-level, low grade of information (density\\check)
+    * Needs aggegated/combined data to extract information of semantic importance
+  * high degree of inaccurate data
+    * Might cause problems with individual sensor analysis
+* Layers:
+  1. (Perception)
+  2. (Network)
+  3. Data acquisition and integration
+  4. Data storage
+  5. Data management and mining
+  6. application optimization
+* [ref] data integration [8]
+* extensive on challenges
+* good analysis of DB technology
 
 ## Resource models
 ### Boek Aksit
