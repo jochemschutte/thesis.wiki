@@ -1,3 +1,10 @@
+# Terminology
+* *metadata* auxiliary data sensors sends about itself, along with application data
+## Architecture
+### sensor-cloud
+* Cloud virtualizes physical sensors
+* [ref] p2 Sensor modeling language [24]
+
 ## Resource models
 ### Boek Aksit
 * [ref] resource models p.63 ref[2,89]
@@ -6,4 +13,4 @@
 * resource aware component: p.64-65
 * Resource utilisation model (RUM): section 6
 * Always over-abstraction -> guarentees
-	
+
