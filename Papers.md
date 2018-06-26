@@ -51,6 +51,20 @@
 * extensive on challenges
 * good analysis of DB technology
 TODO: continue
+### big data storage
+* 3 'V'-characteristics big data
+  1. Volume: size* nr users/devices
+  2. Variety
+  3. Velocity
+    * (Occasional, frequent or real-time)
+  (4. hidden: value. Golden nugget of information)
+* EMC [ref:15] defenition: big data [is] any attribute that challenges constraints of a system capability or business need.
+* Challenges
+  1. capture
+  2. storage
+  4. search
+  5. analysis
+  6. virtualization
 
 ## Resource models
 ### Boek Aksit
