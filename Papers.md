@@ -50,22 +50,41 @@
 * [ref] data integration [8]
 * extensive on challenges
 * good analysis of DB technology
-TODO: continue
+* Challenges
+  1. Data representation models (RUM)
+    * [ref 3]
+    * event invormation management system [ref 7]
+  2. Data storage
+    1. Relational: bad for distributed
+    2. NoSQL: pretty good, bad at ACID, bad for structured data, semi-bad processing
+    3. HDFS: Good on all platforms
+      * [ref 19] optimized sorting and accessing massive small XML files in HDFS
+    4. main memory: decent
+    5. Graph: probably too complicated due to low amount relations
 ### big data storage
 * 3 'V'-characteristics big data
   1. Volume: size* nr users/devices
   2. Variety
   3. Velocity
     * (Occasional, frequent or real-time)
-  (4. hidden: value. Golden nugget of information)
-* EMC [ref:15] defenition: big data [is] any attribute that challenges constraints of a system capability or business need.
+  (4. hidden: Value. Golden nugget of information)
+* EMC [ref:15] defenition: big data [is] any attribute that challenges constraints of a system capability or business 
+need.
 * Challenges
   1. capture
   2. storage
   4. search
   5. analysis
   6. virtualization
-
+* Data extraction 5 steps [ref: 29]
+  1. **Define** the query
+  2. **Search** the big data space for candidate data
+  3. **Transform** the data (extract, transform and load)
+  4. **Entity resolution** verify & select only relevant data
+  5. **Answer the query/question**
+* relational DB less efficient [with ref]
+* stream processing
+  * Google Pregel
 ## Resource models
 ### Boek Aksit
 * [ref] resource models p.63 ref[2,89]
