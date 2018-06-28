@@ -1,6 +1,7 @@
 # Terminology
 * **metadata** auxiliary data sensors sends about itself, along with application data
 * **data mining** extracting information out of large amounts of low-level data
+* **window** relevant range in a stream
 ## Architecture
 ### sensor-cloud
 * Cloud virtualizes physical sensors
@@ -109,10 +110,23 @@ need.
   * non-cyclical graph computation (join, forks, etc)
   * store point that stores last x time of data passed though it. Ad hoc queries can connect to store point
 ### stream processing requirements
-1. Keep data moving. Processing should be done without costly store operation
-2. Use SQL-based stream query language. Due to proliferated use and proven principles. (StreamSQL)
-3. Be able to cope with stream imperfections (Delayed, not recieved, out-of-order data)
-    * todo check Aurora: slack [ref 3]
+* requirements:
+  1. Keep data moving. Processing should be done without costly store operation
+  2. Use SQL-based stream query language. Due to proliferated use and proven principles. (StreamSQL)
+  3. Be able to cope with stream imperfections (Delayed, not recieved, out-of-order data)
+      * todo check Aurora: slack [ref 3]
+  4. Needs deterministic computation (niet heel sterk)
+  5. Should have efficient store and read to persisted data (niet heel sterk)
+  6. Availablity (niet heel sterk)
+  7. Modular and scalable. Even on single core
+  8. Should be able to cope with the data-load (no shit)
+* Stream processing engines fastest and most applicable technology. Compared to Rule processes and DBMSs
+Aurora: a new model
+* Traditional DBMS
+  1. HADP: Human-active, DBMS-passive
+  2. Only current state is of interest
+  3. SW triggers and alerts second class citizen (added to spec later)
+  4. Data is synchronised (present and in-order), and queries have exact answers
 
 ## Resource models
 ### Boek Aksit
