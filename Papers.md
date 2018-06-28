@@ -92,8 +92,8 @@ need.
 * Nice diagram of decision tree
 * design steps:
   1. application requirement and specification
-    1. What situation needs to be detected by the application
-    2. What action should be taken
+      1. What situation needs to be detected by the application
+      2. What action should be taken
   2. Model retrieval and discovery
   3. Model alteration and design
       * User defined operations to combine information
