@@ -67,7 +67,7 @@
   2. Variety
   3. Velocity
     * (Occasional, frequent or real-time)
-  (4. hidden: Value. Golden nugget of information)
+  4. (hidden: Value. Golden nugget of information)
 * EMC [ref:15] defenition: big data [is] any attribute that challenges constraints of a system capability or business 
 need.
 * Challenges
