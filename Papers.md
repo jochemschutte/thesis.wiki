@@ -114,7 +114,6 @@ need.
   1. Keep data moving. Processing should be done without costly store operation
   2. Use SQL-based stream query language. Due to proliferated use and proven principles. (StreamSQL)
   3. Be able to cope with stream imperfections (Delayed, not recieved, out-of-order data)
-      * todo check Aurora: slack [ref 3]
   4. Needs deterministic computation (niet heel sterk)
   5. Should have efficient store and read to persisted data (niet heel sterk)
   6. Availablity (niet heel sterk)
@@ -125,8 +124,25 @@ Aurora: a new model
 * Traditional DBMS
   1. HADP: Human-active, DBMS-passive
   2. Only current state is of interest
-  3. SW triggers and alerts second class citizen (added to spec later)
+  3. SW triggers and alerts are considered second class citizen (added to spec later)
   4. Data is synchronised (present and in-order), and queries have exact answers
+  5. Assumes applications do not require real-time services
+* Monitoring applications cannot deal with these assumptions [direct quote: p1,r3]
+* Data might need to be shed to filter most accurate and impactfull information
+* Operators
+  * filter (SELECT)
+  * Aggregate (foldl)
+  * union (combine two streams)
+### HDFS for small files
+  * HDFS restrictions with small files. Much metadata, increased by file replication, in the NameNode. Huge increase in NameNode memory and communications between NameNode and DataNodes
+    * address space limited by space in the NameNode
+  * Basic approach
+      1. merge small XML files into big files
+      2. prefetch parts of XML files in client
+      3. remerge files as they become more obsolete
+  * Vermoedens:
+    * Niet real-time. Aggegeert buffer en persist dan.
+    * Lastig om relevante informatie bij elkaar te plaatsen
 
 ## Resource models
 ### Boek Aksit
