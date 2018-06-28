@@ -96,7 +96,7 @@ need.
     2. What action should be taken
   2. Model retrieval and discovery
   3. Model alteration and design
-    * User defined operations to combine information
+      * User defined operations to combine information
   4. Application execution and monitoring
     
   
@@ -110,5 +110,5 @@ need.
 * Resource utilisation model (RUM): section 6
 * Always over-abstraction -> guarentees
 
-## TOOD
+## TODO
 search data stream management system
