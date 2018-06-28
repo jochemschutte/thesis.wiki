@@ -98,8 +98,21 @@ need.
   3. Model alteration and design
       * User defined operations to combine information
   4. Application execution and monitoring
-    
-  
+### Aurora: datastream management system
+* Differences with respect to traditional DBMS
+  * unpredictable model
+  * finite window of in-bound data
+  * real-time constraints and non-exact, approximate query results
+  * more flexible optimizations needed (qos based iso response-time based)
+  * ?push based queries iso pul lbased?
+* Concepts:
+  * non-cyclical graph computation (join, forks, etc)
+  * store point that stores last x time of data passed though it. Ad hoc queries can connect to store point
+### stream processing requirements
+1. Keep data moving. Processing should be done without costly store operation
+2. Use SQL-based stream query language. Due to proliferated use and proven principles. (StreamSQL)
+3. Be able to cope with stream imperfections (Delayed, not recieved, out-of-order data)
+    * todo check Aurora: slack [ref 3]
 
 ## Resource models
 ### Boek Aksit
