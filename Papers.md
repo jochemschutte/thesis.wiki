@@ -152,6 +152,3 @@ Aurora: a new model
 * resource aware component: p.64-65
 * Resource utilisation model (RUM): section 6
 * Always over-abstraction -> guarentees
-
-## TODO
-search data stream management system
