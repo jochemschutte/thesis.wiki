@@ -85,6 +85,22 @@ need.
 * relational DB less efficient [with ref]
 * stream processing
   * Google Pregel
+### event information management system
+* 2 components
+  1. **EventWarehouse** collects and analyses events. Possibly transform to unique information object and detect correlation to define events
+  2. **EventStore** calculator and descision maker
+* Nice diagram of decision tree
+* design steps:
+  1. application requirement and specification
+    1. What situation needs to be detected by the application
+    2. What action should be taken
+  2. Model retrieval and discovery
+  3. Model alteration and design
+    * User defined operations to combine information
+  4. Application execution and monitoring
+    
+  
+
 ## Resource models
 ### Boek Aksit
 * [ref] resource models p.63 ref[2,89]
@@ -94,3 +110,5 @@ need.
 * Resource utilisation model (RUM): section 6
 * Always over-abstraction -> guarentees
 
+## TOOD
+search data stream management system
