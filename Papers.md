@@ -143,6 +143,10 @@ Aurora: a new model
   * Vermoedens:
     * Niet real-time. Aggegeert buffer en persist dan.
     * Lastig om relevante informatie bij elkaar te plaatsen
+### benefits iot to cloud
+  Cloud fixes limitations of IoT
+
+
 
 ## Resource models
 ### Boek Aksit
