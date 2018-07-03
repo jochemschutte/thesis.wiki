@@ -2,6 +2,9 @@
 * **metadata** auxiliary data sensors sends about itself, along with application data
 * **data mining** extracting information out of large amounts of low-level data
 * **window** relevant range in a stream
+# Contemplations
+* problem area is scalable (more and more sensors), so solution should be scalable (big data)
+# Papers
 ## Architecture
 ### sensor-cloud
 * Cloud virtualizes physical sensors
@@ -134,6 +137,7 @@ Aurora: a new model
   * Aggregate (foldl)
   * union (combine two streams)
 ### HDFS for small files
+  * HDFS file block is typically 64 megabytes
   * HDFS restrictions with small files. Much metadata, increased by file replication, in the NameNode. Huge increase in NameNode memory and communications between NameNode and DataNodes
     * address space limited by space in the NameNode
   * Basic approach
@@ -144,8 +148,25 @@ Aurora: a new model
     * Niet real-time. Aggegeert buffer en persist dan.
     * Lastig om relevante informatie bij elkaar te plaatsen
 ### benefits iot to cloud
-  Cloud fixes limitations of IoT
-
+* Cloud fixes limitations of IoT
+### Google big table
+* Four goals:
+    !. Wide applicability
+    2. Scalability
+    3. High performance
+    4. High availability
+* Different to other relational db's  
+    1. dynamic table layout controll
+    2. supports reasoning of locality by key
+* Big map, indexed by (row key, column key, timestamp)
+* Automatic garbage collection
+  * last X entries or only entries since Y
+### spark streaming
+* typical: record-at-a-time. Problems
+    1. **Fault tolerance**. Needs replication. double hardware, limited fault tolerance capability
+    2. **Consistency** of machines and computation state
+    3. **Unification with batch processing**. Different aproaches require different implementations. Additionally difficult to combine batch data and streaming data.
+* Solution: D-Streams (discretized streams). Treat streams as batches of small intervals.
 
 
 ## Resource models
