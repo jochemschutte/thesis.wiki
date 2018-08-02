@@ -2,7 +2,6 @@
 * **metadata** auxiliary data sensors sends about itself, along with application data
 * **data mining** extracting information out of large amounts of low-level data
 * **window** relevant range in a stream
-* Domain analysis
 # Contemplations
 * problem area is scalable (more and more sensors), so solution should be scalable (big data)
 # Papers
@@ -168,7 +167,10 @@ Aurora: a new model
     2. **Consistency** of machines and computation state
     3. **Unification with batch processing**. Different aproaches require different implementations. Additionally difficult to combine batch data and streaming data.
 * Solution: D-Streams (discretized streams). Treat streams as batches of small intervals.
-
+### Boek aksit- IoT architecture
+* Domain analysis
+  1. Domain scoping
+  2. Domain modelling
 
 ## Resource models
 ### Boek Aksit
@@ -178,3 +180,4 @@ Aurora: a new model
 * resource aware component: p.64-65
 * Resource utilisation model (RUM): section 6
 * Always over-abstraction -> guarentees
+
