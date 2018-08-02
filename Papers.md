@@ -175,7 +175,6 @@ Aurora: a new model
 * pub/sub vs. req/reply
 * Integeration types/levels
 * Deployment model
-* MPTA algorithm?
 
 ## Resource models
 ### Boek Aksit
