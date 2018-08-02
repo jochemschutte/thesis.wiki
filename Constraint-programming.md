@@ -4,4 +4,4 @@
   * derived parameters
 ### Transformation
 * OCL?
-* *ECL*i*PS*e solver
+* **ECL**i**PS**e solver
