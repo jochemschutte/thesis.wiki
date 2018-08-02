@@ -2,6 +2,7 @@
 * **metadata** auxiliary data sensors sends about itself, along with application data
 * **data mining** extracting information out of large amounts of low-level data
 * **window** relevant range in a stream
+* Domain analysis
 # Contemplations
 * problem area is scalable (more and more sensors), so solution should be scalable (big data)
 # Papers
