@@ -171,6 +171,11 @@ Aurora: a new model
 * Domain analysis
   1. Domain scoping
   2. Domain modelling
+* Feature diagram?
+* pub/sub vs. req/reply
+* Integeration types/levels
+* Deployment model
+* MPTA algorithm?
 
 ## Resource models
 ### Boek Aksit
