@@ -1,2 +1,3 @@
 Architecture
- * make accumulator distributed
+* make accumulator distributed
+* Connect component to kafka
