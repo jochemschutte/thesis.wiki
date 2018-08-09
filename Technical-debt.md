@@ -1,0 +1,2 @@
+Architecture
+ * make accumulator distributed
