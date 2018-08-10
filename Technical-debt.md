@@ -1,5 +1,6 @@
 ### Architecture
 * make accumulator distributed
+* sort buffer
 * Connect component to kafka
 * Historic with DB (query)
 
