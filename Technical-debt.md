@@ -7,3 +7,4 @@
 ### RUM
 * message to export errors
 * RPM relations
+* intelligent reporting
