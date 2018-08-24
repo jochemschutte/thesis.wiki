@@ -6,7 +6,7 @@
 
 
 ### RUM
-* RPM relations
+* RPM relations (1d)
 
 
 ### Small
