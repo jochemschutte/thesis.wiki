@@ -1,12 +1,16 @@
 ### Architecture
-* make accumulator distributed
-* sort buffer
-* Connect component to kafka
-* Historic with DB (query)
-* MappedAccumulator mapper as function or method (consider distribution)
+* make accumulator distributed (1,5d)
+* Connect component to kafka (0,5d)
+* Historic with DB (query) (???)
+* Dedicated logger
+
 
 ### RUM
-* message to export errors
 * RPM relations
-* intelligent reporting
+
+
+### Small
+* MappedAccumulator mapper as function or method (consider distribution)
+
+### Toekomst
 * checkable message protocol
