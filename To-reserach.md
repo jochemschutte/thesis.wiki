@@ -1,0 +1,7 @@
+* duidelijke eisen (scope/boundries)
+* why deze technologie
+* why deze componenten
+* Hoe te compenseren voor partial dataset
+  * dead nodes detectern
+  * historic data for no send
+  
