@@ -1,13 +1,16 @@
 h2.Single message
+
 h3.SingleMessageProcessor
 * implement:
   * runForMessage(IOMessage m)
+
 h3.RumProcessor
 * Fully automated analyser
 * Fully automated export
 * implement:
   * construct engine
   * specify exporters
+
 h3. HistoricProcessor (obsolete?)
 * Retains buffer
 * implement:
@@ -15,6 +18,7 @@ h3. HistoricProcessor (obsolete?)
   * cleanHistory(List<IOMessage> range)
 
 h2.Accumulators
+
 h3.AccumulatorProcessor (obsolete?)
 * accumulates stream of messages. Cuts off stream at timed interval
 * Allows sorting of messages
@@ -22,6 +26,7 @@ h3.AccumulatorProcessor (obsolete?)
 * implement
   * sortRange(List<IOMessage range) //return range; is possible
   * runForRange(List<IOMessage range)
+
 h3.MappedAccumulator
 * "mimics" MapReduce
 * TODO run as RDD
