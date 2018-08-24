@@ -6,7 +6,8 @@
   * historic data for no send
 * DB
   * connection
-  * hoe met distributed
+  * hoe met distributed nodes
+    * fetch -> distribute, distribute -> fetch
 * resiliance
   * fault recovery
   
