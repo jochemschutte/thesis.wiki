@@ -1,5 +1,5 @@
 ### Architecture
-* make accumulator distributed (1,5d)
+* make accumulator distributed (1d)
 * Connect component to kafka (0,5d)
 * Historic with DB (query) (???)
 * Dedicated logger
