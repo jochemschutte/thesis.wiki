@@ -4,4 +4,9 @@
 * Hoe te compenseren voor partial dataset
   * dead nodes detectern
   * historic data for no send
+* DB
+  * connection
+  * hoe met distributed
+* resiliance
+  * fault recovery
   
