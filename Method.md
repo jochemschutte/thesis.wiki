@@ -40,6 +40,7 @@
 3. metamodel improvements & simulator adaptations
 * noted improvements 1&3
   * ability to map/filter data according to key (mitigate participation bias)
+  * adjustments and shortcuts to facilitate high intensity runs (large nr processors and/or high speedup)
 
 
 
