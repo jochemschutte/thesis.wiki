@@ -26,27 +26,17 @@
 * TODO verify simulation conditions and case
 
 ## Iterations
-<ol>
-<li>RUM
-  <div style="list-style-type: lower-alpha"> 
-  <ol>
-  <li>metamodel
-  <li>test case implementation
-    <ul><li>Defend validity and representative</ul>
-  <li>RUM metamodel improvements & test adaptations
-  </ol>
- </div>
-<li>Components (simulated & distribution mocked on single machine)
-  <ol type="a">  
-  <li>metamodel(simulated)
-  <li>Simulator & test case implementation
-    <ul>
-    <li>Pubsub simulated, RDD simulated, not distributed
-    <li>Defend validity and representative
-    <li>Function over performance testing. implementation and simulator not run as scaleable
-    </ul>
-  <li>metamodel improvements & simulator adaptations
-  </ol>
-</ol>
+1. RUM
+    1. metamodel
+    2. test case implementation
+        * Defend validity and representative
+    3. RUM metamodel improvements & test adaptations
+2. Components (simulated & distribution mocked on single machine)
+    1. metamodel(simulated)
+    2. Simulator & test case implementation
+        * Pubsub simulated, RDD simulated, not distributed
+        * Defend validity and representative
+        * Function over performance testing. implementation and simulator not run as scaleable
+    3. metamodel improvements & simulator adaptations
 
 
