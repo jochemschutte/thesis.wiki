@@ -1,7 +1,4 @@
 
-<head><style>
-ol ol {list-style-type: lower-alpha;}
-</style></head>
 ## DSM
 ### Design cycle
 * "Treatment is the interaction between artefact and problem context"
@@ -34,6 +31,7 @@ ol ol {list-style-type: lower-alpha}
 </style>
 <ol>
 <li>RUM
+  <div class="lower_alpha"></div>
   <ol type="a"> 
   <li>metamodel
   <li>test case implementation
