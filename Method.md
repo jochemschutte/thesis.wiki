@@ -28,12 +28,14 @@
 ## Iterations
 <ol>
 <li>RUM
-  <ol style="list-style-type: lower-alpha"> 
+  <div style="list-style-type: lower-alpha"> 
+  <ol>
   <li>metamodel
   <li>test case implementation
     <ul><li>Defend validity and representative</ul>
   <li>RUM metamodel improvements & test adaptations
   </ol>
+ </div>
 <li>Components (simulated & distribution mocked on single machine)
   <ol type="a">  
   <li>metamodel(simulated)
