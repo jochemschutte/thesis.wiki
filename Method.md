@@ -1,6 +1,6 @@
 ## DSM
 ### Design cycle
-* ''Treatment is the interaction between artefact and problem context''
+* "Treatment is the interaction between artefact and problem context"
 ### Validation & Evaluation
 * Validation
   * Before implementation
