@@ -38,5 +38,8 @@
     * Defend validity and representative
     * Function over performance testing. implementation and simulator not run as scaleable
 3. metamodel improvements & simulator adaptations
+* noted improvements 1&3
+  * ability to map/filter data according to key (mitigate participation bias)
+
 
 
