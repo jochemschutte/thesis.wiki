@@ -25,10 +25,13 @@
 * TODO verify simulation conditions and case
 
 ## Iterations
-* RUM
-* RUM2
-* Components (simulated)
-* [sub-cycle] Simulator
-  * Could be omitted
-  * important to answer questions about representative model
-* Components (simulated) extended
+1a. RUM metamodel
+1b. RUM test model
+  * Defend validity and representative
+1c. RUM metamodel improvements & test adaptations
+
+2a. Components metamodel(simulated)
+2b Simulator
+  * Defend validity and representative
+  * Function over performance testing. implementation and simulator not run as scalable
+2c. Components (simulated) metamodel improvements & simulator adaptationsNote simulation: function over performance tests (application 
