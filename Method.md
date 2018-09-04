@@ -30,7 +30,8 @@
 1. metamodel
 2. test case implementation
     * Defend validity and representative
-3. RUM metamodel improvements & test adaptations
+3. Runnable metamodel
+4. RUM metamodel improvements & test adaptations
   * Could model, could not run
     * calculation ordering
     * non-consuming consumers (CALC)
