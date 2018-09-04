@@ -31,6 +31,10 @@
 2. test case implementation
     * Defend validity and representative
 3. RUM metamodel improvements & test adaptations
+  * Could model, could not run
+    * calculation ordering
+    * non-consuming consumers (CALC)
+    * Specifiable requirements. Introduces a new specifiable componenet, reduces nr of components. No componenets just for requirement
 #### 2. Components (simulated & distribution mocked on single machine)
 1. metamodel(simulated)
 2. Simulator & test case implementation
