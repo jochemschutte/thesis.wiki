@@ -25,6 +25,9 @@
 * TODO verify simulation conditions and case
 
 ## Iterations
+<style>
+ol ol {list-style-type: lower-alpha}
+</style>
 <ol>
 <li>RUM
   <ol type="a"> 
