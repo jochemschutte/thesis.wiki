@@ -10,4 +10,4 @@
     * fetch -> distribute, distribute -> fetch
 * resiliance
   * fault recovery
-  
+* run RUM as prolog
