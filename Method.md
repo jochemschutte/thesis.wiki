@@ -29,4 +29,6 @@
 * RUM2
 * Components (simulated)
 * [sub-cycle] Simulator
+  * Could be omitted
+  * important to answer questions about representative model
 * Components (simulated) extended
