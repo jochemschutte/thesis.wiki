@@ -1,8 +1,7 @@
-<head>
+
 <style>
 ol ol {list-style-type: lower-alpha}
 </style>
-</head>
 ## DSM
 ### Design cycle
 * "Treatment is the interaction between artefact and problem context"
