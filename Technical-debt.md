@@ -7,7 +7,7 @@
 
 ### RUM
 * RPM relations (1d)
-* ResourceFunctions string -> Function
+* ResourceFunctions string -> Function (0.5d)
 
 
 ### Small
