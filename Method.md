@@ -28,7 +28,7 @@
 ## Iterations
 <ol>
 <li>RUM
-  <ol style="list-style-type: lower-alpha;"> 
+  <ol style="list-style-type: lower-alpha"> 
   <li>metamodel
   <li>test case implementation
     <ul><li>Defend validity and representative</ul>
