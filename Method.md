@@ -25,11 +25,15 @@
 * TODO verify simulation conditions and case
 
 ## Iterations
-1. RUM 
-    1. metamodel
-    2. test case implementation
+<ol>
+<li>RUM
+    <ol> 
+    <li> metamodel
+    <li> test case implementation
       * Defend validity and representative
-    3. RUM metamodel improvements & test adaptations
+    <li> RUM metamodel improvements & test adaptations
+    </ol>
+</ol>
 2. Components (simulated & distribution mocked on single machine)
   1. metamodel(simulated)
   2. Simulator & test case implementation
@@ -38,8 +42,4 @@
     * Function over performance testing. implementation and simulator not run as scaleable
   3. metamodel improvements & simulator adaptations
 
-<ol>
-<li> one
-<li> two
-</ol>
 
