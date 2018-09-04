@@ -26,10 +26,10 @@
 
 ## Iterations
 1. RUM 
-  1.1 metamodel
-  1.2 test case implementation
-    * Defend validity and representative
-  3. RUM metamodel improvements & test adaptations
+    1. metamodel
+    2. test case implementation
+      * Defend validity and representative
+    3. RUM metamodel improvements & test adaptations
 2. Components (simulated & distribution mocked on single machine)
   1. metamodel(simulated)
   2. Simulator & test case implementation
