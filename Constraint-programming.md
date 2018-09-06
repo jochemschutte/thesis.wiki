@@ -16,9 +16,15 @@
 * ASSL:try(Sequence{v1,v2,v3}). Generates sequence of configurations
   * Possibly difficult for optimization
 
-## Thoughts
-* optimizer as invariont with @pre
-
 ## Problems
 * Problems with continous domain
 * Problems with loose coupling
+
+## Possible implementation
+* Choco solver (Java)
+* calculations as CArExpression.
+* RPM parameters as constants (obligatory)
+* Needs bindings between RPM vars!
+  * Encode model name as int
+  * Constraints to enforce
+
