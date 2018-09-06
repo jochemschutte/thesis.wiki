@@ -18,3 +18,7 @@
 
 ## Thoughts
 * optimizer as invariont with @pre
+
+## Problems
+* Problems with continous domain
+* Problems with loose coupling
