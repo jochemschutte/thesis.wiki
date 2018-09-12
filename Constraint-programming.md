@@ -19,6 +19,7 @@
 ## Problems
 * Problems with continous domain
 * Problems with loose coupling
+* Problems with changing values
 
 ## Possible implementation
 * Choco solver (Java)
