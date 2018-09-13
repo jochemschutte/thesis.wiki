@@ -1,5 +1,5 @@
 ## Technical Debt
-* calcUpwards rekening houden met topSort
+* niet changen als heuristics hetzelfde zijn
 ### Feature model
 * paramter: any characteristic of a [feature] that can be measured
   * basic parameters
