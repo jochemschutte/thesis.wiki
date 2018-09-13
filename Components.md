@@ -1,25 +1,25 @@
-h2.Single message
+## Single message
 
-h3.SingleMessageProcessor
+### SingleMessageProcessor
 * implement:
   * runForMessage(IOMessage m)
 
-h3.RumProcessor
+### RumProcessor
 * Fully automated analyser
 * Fully automated export
 * implement:
   * construct engine
   * specify exporters
 
-h3. HistoricProcessor (obsolete?)
+### HistoricProcessor (obsolete?)
 * Retains buffer
 * implement:
   * runForMessageHistoric(List<IOMessage> range)
   * cleanHistory(List<IOMessage> range)
 
-h2.Accumulators
+## Accumulators
 
-h3.AccumulatorProcessor (obsolete?)
+### AccumulatorProcessor (obsolete?)
 * accumulates stream of messages. Cuts off stream at timed interval
 * Allows sorting of messages
 * TODO run as RDD
@@ -27,7 +27,7 @@ h3.AccumulatorProcessor (obsolete?)
   * sortRange(List<IOMessage range) //return range; is possible
   * runForRange(List<IOMessage range)
 
-h3.MappedAccumulator
+### MappedAccumulator
 * "mimics" MapReduce
 * TODO run as RDD
 * Allows multiple MapReduce iterations before collecting
