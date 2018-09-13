@@ -1,3 +1,5 @@
+## Technical Debt
+* calcUpwards rekening houden met topSort
 ### Feature model
 * paramter: any characteristic of a [feature] that can be measured
   * basic parameters
