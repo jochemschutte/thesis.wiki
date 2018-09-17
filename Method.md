@@ -36,6 +36,7 @@
     * calculation ordering
     * non-consuming consumers (CALC)
     * Specifiable requirements. Introduces a new specifiable componenet, reduces nr of components. No componenets just for requirement
+5. constraint programming algorithm
 #### 2. Components (simulated & distribution mocked on single machine)
 1. metamodel(simulated)
 2. Simulator & test case implementation
