@@ -4,7 +4,6 @@
 * Historic with DB (query) (???)
 * Dedicated logger
 
-
 ### RUM
 * RPM relations (1d)
 * ResourceFunctions string -> Function (0.5d)
