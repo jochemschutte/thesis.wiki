@@ -7,11 +7,12 @@
 ### General
 * local inconsistency cannot statisfy general consistency
 * pruning
+* Backtracking
+    * Optimal (systematic)
 * Todo: research constraint propagation
 * Todo: research variable prioritization (automated)
-* Algorithms
-    * Backtracking
-        * Optimal (systematic)
+    * variable priopr: do-able
+    * value prior: niet nuttig (oplossing moet optimaal zijn)
 ### Feature model
 * paramter: any characteristic of a [feature] that can be measured
   * basic parameters
