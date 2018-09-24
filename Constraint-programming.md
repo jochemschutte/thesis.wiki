@@ -5,6 +5,7 @@
 * niet changen als heuristics hetzelfde zijn
 ## Papers
 ### General
+* [efficient] Solvers can be designed specifically for models
 * local inconsistency cannot statisfy general consistency
 * pruning
 * Backtracking
