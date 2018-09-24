@@ -3,6 +3,15 @@
 * Benchmark
 ## Technical Debt
 * niet changen als heuristics hetzelfde zijn
+## Papers
+### General
+* local inconsistency cannot statisfy general consistency
+* pruning
+* Todo: research constraint propagation
+* Todo: research variable prioritization (automated)
+* Algorithms
+    * Backtracking
+        * Optimal (systematic)
 ### Feature model
 * paramter: any characteristic of a [feature] that can be measured
   * basic parameters
