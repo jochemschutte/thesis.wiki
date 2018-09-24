@@ -7,13 +7,16 @@
 ### General
 * [efficient] Solvers can be designed specifically for models
 * local inconsistency cannot statisfy general consistency
-* pruning
+* (refine/)pruning (local consistency)
 * Backtracking
     * Optimal (systematic)
 * Todo: research constraint propagation
 * Todo: research variable prioritization (automated)
+    * Example fill reachable value next
     * variable priopr: do-able
     * value prior: niet nuttig (oplossing moet optimaal zijn)
+#### Thoughts
+* arc inconsistency
 ### Feature model
 * paramter: any characteristic of a [feature] that can be measured
   * basic parameters
