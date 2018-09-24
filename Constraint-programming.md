@@ -7,7 +7,6 @@
 ### General
 * [efficient] Solvers can be designed specifically for models
 * local inconsistency cannot statisfy general consistency
-* (refine/)pruning (local consistency)
 * Backtracking
     * Optimal (systematic)
 * Todo: research constraint propagation
