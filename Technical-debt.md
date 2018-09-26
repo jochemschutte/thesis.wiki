@@ -7,6 +7,7 @@
 ### RUM
 * RPM relations (1d)
 * ResourceFunctions string -> Function (0.5d)
+    * Assessment Function vs. Interpreter vs. Expression
 
 
 ### Small
