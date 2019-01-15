@@ -21,3 +21,7 @@ TODO: why some things server based ISO sensor based (with regard to data reducti
 * resources: energy, bandwidth, memory, processing. Energy chief concern.
 * Qos moeilijk hierdoor
 * Iedere node is anders door event sensing en distance to basestation
+
+### Survey extra bron
+* active cpu 10% radio ISO 0.1%
+* Maar onderschrijft wel de asserties (niet expliciet de 0.1% though)
