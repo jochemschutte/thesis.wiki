@@ -11,6 +11,6 @@ Complementing techniques
       * Stochastic model: to depect state of observed area/phenomenon to a [palpable] degree of certainty
       * Time series forecsating. Prediction based on temporally distributed data
       * Algorithmic: other model built by an algorithm
-    * Data-aware sensing schemes. trading off certainty with energy consumption. Though adaptive sensor intervalles, image composition of complementary sensors based on the observations.
-  * Mobility based: ook genoemd, maar vereist specifieke hardware (changes)
+  * Data-aware sensing schemes. trading off certainty with energy consumption. Though adaptive sensor intervalles, image composition of complementary sensors based on the observations.
+* Mobility based: ook genoemd, maar vereist specifieke hardware (changes)
 
