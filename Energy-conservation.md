@@ -1,6 +1,6 @@
 ### Survey
 * duty cycling: go to sleep when idle and make effective use of uptime
- * topology control: use dynamic topology to exploit redundancy in the network.
+  * topology control: use dynamic topology to exploit redundancy in the network.
 * Data driven aproaches
 ** Data reduction
 *** data compression. cpu cheaper then radio
