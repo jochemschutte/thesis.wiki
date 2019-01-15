@@ -1,6 +1,6 @@
 ### Survey
 * duty cycling
-  * Sensor based: go to sleep when idle and make effective use of uptime
+  * Sensor based power management: go to sleep when idle and make effective use of uptime
   * topology control: use dynamic topology to exploit redundancy in the network.
 * Data driven aproaches
   * Data reduction
