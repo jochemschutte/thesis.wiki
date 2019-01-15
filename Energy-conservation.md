@@ -1,5 +1,5 @@
 ### Survey
-1. radio and sensor big impact on power consumption. Computations less so. (1 bit vs 1000 computations)
+1. radio and sensor big impact on power consumption. Computations less so. (1 bit vs 1000 instructions)
 1. Complementing techniques
 * duty cycling
   * Sensor based power management: go to sleep when idle and make effective use of uptime
