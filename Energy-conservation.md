@@ -15,3 +15,4 @@
   * Data-aware sensing schemes. trading off certainty with energy consumption. Though adaptive sensor intervalles, image composition of complementary sensors based on the observations.
 * Mobility based: ook genoemd, maar vereist specifieke hardware (changes)
 
+TODO: why some things server based ISO sensor based (with regard to data reduction and cheap computations)
