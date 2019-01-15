@@ -16,3 +16,7 @@
 * Mobility based: ook genoemd, maar vereist specifieke hardware (changes)
 
 TODO: why some things server based ISO sensor based (with regard to data reduction and cheap computations)
+### Challenges
+* resources: energy, bandwidth, memory, processing. Energy chief concern.
+* Qos moeilijk hierdoor
+* Iedere node is anders door event sensing en distance to basestation
