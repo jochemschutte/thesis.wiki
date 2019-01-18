@@ -13,7 +13,7 @@
       * Stochastic model: to depect state of observed area/phenomenon to a [palpable] degree of certainty
       * Time series forecsating. Prediction based on temporally distributed data
       * Algorithmic: other model built by an algorithm
-  * Data-aware sensing schemes. trading off certainty with energy consumption. Though adaptive sensor intervalles, image composition of complementary sensors based on the observations.
+  * Data-aware sensing schemes. trading off certainty with energy consumption. Through adaptive sensor intervalles, image composition of complementary sensors based on the observations. Trades QoI for energy (qoi-energy-management)
 * Mobility based: ook genoemd, maar vereist specifieke hardware (changes)
 
 TODO: why some things server based ISO sensor based (with regard to data reduction and cheap computations)
