@@ -29,3 +29,9 @@
 * Reusability
   * Can data be reused (replicated
   * (raw) data can be distributed along different channels for different processors, for different purposes
+
+### QoS challenges
+Main challenges:
+1. Extreme resource constraints
+1. Large scale and dynamic deployment
+1. application-specific & data-centric communication
