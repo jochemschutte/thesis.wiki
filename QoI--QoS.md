@@ -35,3 +35,8 @@ Main challenges:
 1. Extreme resource constraints
 1. Large scale and dynamic deployment
 1. application-specific & data-centric communication
+
+### qos multi-layer strategy
+* classic: delay, jitter, bandwidth packet loss
+* WSN specific: coverage, exposure (how well can an object be seen), energy cost, lifetime
+* challenges in lifetime can be solved individually, but to expensive (strain on resources). Therefore single management solution.
